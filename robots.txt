@@ -1,0 +1,5 @@
+# 2026 vs 2027 달라지는 돈 계산기
+User-agent: *
+Allow: /
+
+Sitemap: https://xodlrtt-lang.github.io/sitemap.xml
